@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Match invoice references with incoming payments in two CSV files, trace every instalment and export an Excel report. All on your device.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>TallyMatch</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' rx='12' fill='%234f45d5'/%3E%3Cpath d='M9 13h22M20 13v16' stroke='white' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header><div class="wrap top">
+    <div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36">
+      <rect width="36" height="36" rx="11" fill="#5645d8"/>
+      <path d="M8 11.5h20M17.5 12v14" stroke="white" stroke-width="4.3" stroke-linecap="round"/>
+      <path d="m22 21 2.5 2.5L30 18" stroke="#a0ffd8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>TallyMatch</div>
+    <nav id="nav" aria-label="TallyMatch"></nav>
+  </div></header>
+  <main class="wrap">
+    <section id="title"></section>
+    <section id="stats"></section>
+    <div class="layout">
+      <section class="panel" id="ledger">
+        <div id="tools"></div>
+        <div id="matches"></div>
+      </section>
+      <aside class="panel" id="side" aria-live="polite"></aside>
+    </div>
+    <footer id="footer"></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialogtitle"></dialog>
+  <div id="notice" role="status"></div>
+  <noscript>Enable JavaScript to compare payments. 请启用 JavaScript 以进行对账。</noscript>
+  <script src="src/sample.js"></script>
+  <script src="src/core.js"></script>
+  <script src="src/xlsx.js"></script>
+  <script src="src/ui.js"></script>
+</body>
+</html>
